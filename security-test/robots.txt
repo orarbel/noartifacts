@@ -1,0 +1,11 @@
+# *
+User-agent: *
+Allow: /
+Disallow: /lp/
+
+# Host
+Host: https://toffu.ai
+
+# Sitemaps
+Sitemap: https://toffu.ai/sitemap.xml
+Sitemap: https://toffu.ai/video-sitemap.xml
